@@ -1,6 +1,6 @@
 {
  "source": "https://bigospeedrun.com/chat-knowledge.json (written by scripts/sync-boards.ts --write)",
- "updatedAt": "2026-12-11T22:19:30Z",
+ "updatedAt": "2026-12-19T00:21:33Z",
  "problems": [
   {
    "path": "/integer-multiplication",
@@ -139,6 +139,10 @@
    {
     "path": "/other/busy-beaver-zfc",
     "title": "Busy Beaver independence from ZFC"
+   },
+   {
+    "path": "/other/sparse-squares",
+    "title": "Sparse squares of polynomials"
    }
   ]
  }
