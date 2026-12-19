@@ -147,6 +147,10 @@
    {
     "path": "/other/union-closed",
     "title": "Frankl's union-closed sets conjecture"
+   },
+   {
+    "path": "/other/polynomial-factoring",
+    "title": "Deterministic polynomial factorization over prime fields"
    }
   ]
  }
