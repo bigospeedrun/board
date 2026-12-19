@@ -143,6 +143,10 @@
    {
     "path": "/other/sparse-squares",
     "title": "Sparse squares of polynomials"
+   },
+   {
+    "path": "/other/union-closed",
+    "title": "Frankl's union-closed sets conjecture"
    }
   ]
  }
