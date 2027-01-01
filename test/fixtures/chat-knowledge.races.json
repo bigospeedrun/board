@@ -1,6 +1,6 @@
 {
  "source": "https://bigospeedrun.com/chat-knowledge.json (written by scripts/sync-boards.ts --write)",
- "updatedAt": "2026-12-31T15:20:24Z",
+ "updatedAt": "2027-01-01T22:21:25Z",
  "problems": [
   {
    "path": "/integer-multiplication",
@@ -155,6 +155,10 @@
    {
     "path": "/other/walsh-hadamard-depth-two",
     "title": "Depth-two Walsh-Hadamard transform"
+   },
+   {
+    "path": "/other/metric-tsp",
+    "title": "Metric TSP approximation ratio"
    }
   ]
  }
